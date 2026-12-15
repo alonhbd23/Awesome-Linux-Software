@@ -1337,6 +1337,7 @@ _For a more comprehensive/advanced/better categorized/... list of Linux audio so
 #### File Sharing
 
 - [![Open-Source Software][oss icon]](https://github.com/mafintosh/airpaste) [airpaste](https://github.com/mafintosh/airpaste) - A 1-1 network pipe that auto discovers other peers using mdns.
+- [![Open-Source Software][oss icon]](https://github.com/alonhbd23/beam) [Beam](https://alonhbd23.github.io/beam/) - Native Apple AirDrop (AWDL) and Wi-Fi 6 QR file sharing for Linux and Windows.
 - [![Open-Source Software][oss icon]](https://github.com/schollz/croc) [croc](https://schollz.com/blog/croc6/) - Easily and securely send things from one computer to another.
 - [CrossFTP](https://www.crossftp.com/ftp-client.htm) - CrossFTP makes it extremely simple to manage the FTP related tasks.
 - [D-lan](https://www.d-lan.net/) - A free LAN file sharing software.
